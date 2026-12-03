@@ -1,0 +1,24 @@
+﻿· NUEVO (centralita): las actualizaciones pueden llegar solas por internet, con FIRMA DIGITAL. Si pones «ServidorActualizaciones» (y tu clave pública) en empresa.ini, cada Outlook mira tu central cada pocas horas y, si el paquete está firmado con tu clave, se actualiza solo. Sin pasar el ZIP a mano ni tener tu ordenador encendido, y sin que nadie pueda colar nada.
+· NUEVO: botón «Repartir uno a uno» (modo continuo): primero eliges qué carpeta repartir (de tus «Carpetas a organizar», sin ir a Ajustes) y te enseña uno detrás de otro los remitentes que aún no tienen carpeta. Un clic en la carpeta (o «Seleccionar del menú», con todas tus carpetas) y pasa al siguiente; «Saltar» lo deja para otro momento y «Parar» acaba.
+· Más sencillo: se quita todo lo de los colores (categorías) al asignar y en «Direcciones», porque no se usaba. Si alguna dirección tenía color, se conserva.
+· Instalar y Actualizar abren una ventana propia con el logotipo y una barra de progreso. Ya no se ven ventanas negras.
+· Más seguro: la versión nueva se prepara aparte y solo sustituye a la anterior si sale bien. Si fallara, sigues con la que tenías y Outlook se vuelve a abrir.
+· Arrastrar: ahora el programa también comprueba cada 2 segundos si ha salido algún correo de «Clasificar» (o de otra carpeta a organizar) y lo busca, sin depender de los avisos de Outlook.
+· Arreglado: al arrastrar un correo de «Clasificar» (o de otra carpeta a organizar) a una carpeta, ahora sí pregunta «¿Recordarlo para los próximos?» y, si dices que sí, mueve también los demás de esa dirección.
+· Guía de bienvenida nueva (8 pantallas): explica desde cero cómo funciona, para quien no lo ha usado nunca. Se puede volver a ver en «Ajustes» › «Ver la guía».
+· Por dentro: el código está ordenado en varios archivos para que los cambios sean más seguros. No cambia nada de lo que ves.
+· El buzón de problemas es más sencillo: solo un espacio para escribir el problema.
+· Para toda la empresa: «empresa.ini» deja la configuración puesta para todos (carpeta para clasificar, Enviados, arrastrar, copias…). Para instalar en muchos ordenadores sin preguntas, una herramienta puede lanzar «instalador\instalar.ps1 -Silencioso».
+· Avisos de errores: si el programa falla, llega a francmarimon@gmail.com solo el detalle técnico del fallo (como mucho uno al día). No se envía nada de lo que hace cada persona: ni correos, ni direcciones, ni estadísticas.
+· «Buzón de problemas»: todo se envía a francmarimon@gmail.com.
+· Arreglado: la pregunta «¿Recordarlo para los próximos?» al arrastrar un correo a una carpeta ahora sale en Outlook (se detecta de otra manera, más segura).
+· Arrastra un correo de «Clasificar» (o de otra carpeta a organizar) a una carpeta y te pregunta: «¿Recordarlo para los próximos?». El botón «Asignar carpeta» sigue igual.
+· «Buzón de problemas» en la cinta: escribe qué pasa y se envía por correo (con el registro para encontrar el fallo).
+· Copias de seguridad de todo (direcciones, carpetas a organizar, ajustes e historial), las 5 últimas. Se pueden guardar en una carpeta de la red y recuperar con «Ajustes» › «Recuperar una copia…».
+· Una misma dirección puede ir a carpetas distintas según de qué carpeta venga el correo (por ejemplo: lo que envías a super@… a «Pedidos» y lo que recibes de super@… a «Comercios»).
+· «Direcciones»: primero eliges la carpeta («1. Elige la carpeta»), ves todas sus direcciones y lo que cambias o eliminas solo afecta a esa carpeta. Si ya había correos archivados en el sitio equivocado, te ofrece llevarlos al nuevo.
+· «Deshacer» deja elegir entre tus últimos 10 cambios (se guardan aunque cierres Outlook).
+· Botón «Estadísticas»: cuántos correos se han clasificado, de qué empresas y a qué carpetas.
+· Actualizaciones desde una carpeta compartida: Outlook avisa cuando hay una versión nueva.
+· El programa viene ya preparado: se instala más rápido y los antivirus avisan menos.
+· «Direcciones» con buscador: por empresa, dirección exacta, carpeta o color.
