@@ -1,4 +1,6 @@
-﻿· El aviso «Hecho. A partir de ahora…» que sale al asignar una carpeta a una dirección ahora lleva una casilla «No volver a mostrar este aviso». Si la marcas, deja de aparecer para siempre (lo puedes volver a activar en «Ajustes» › «Avisos»). Los cambios se siguen pudiendo deshacer igual.
+﻿· Arreglado: si borras una carpeta en Outlook, las direcciones que llevaban a esa carpeta (que antes daban error y no se podían quitar) ahora se quitan solas. No se borra ningún correo, y lo quitado queda guardado en «direcciones_quitadas.txt» por si hiciera falta.
+· NUEVO botón «Buscar actualización» en la cinta: al pulsarlo, comprueba al momento si hay una versión nueva en la central y, si la hay, la instala (conservando tus direcciones y ajustes). Si ya tienes la última, te lo dice.
+· El aviso «Hecho. A partir de ahora…» que sale al asignar una carpeta a una dirección ahora lleva una casilla «No volver a mostrar este aviso». Si la marcas, deja de aparecer para siempre (lo puedes volver a activar en «Ajustes» › «Avisos»). Los cambios se siguen pudiendo deshacer igual.
 · Las actualizaciones por la central (internet) se comprueban ahora cada minuto, así las versiones nuevas llegan enseguida.
 · Instalación más tranquila: el instalador quita la marca de «descargado de internet» para que Windows no bloquee ni asuste, y el paquete trae una hoja «LEER PRIMERO» con los pasos.
 · La Ayuda tiene ahora un «Primeros pasos (en resumen)» para quien no lo ha usado nunca.
