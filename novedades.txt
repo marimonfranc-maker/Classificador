@@ -1,4 +1,22 @@
-﻿· Arreglo de la actualización automática: ya no se lanzan dos actualizaciones a la vez (que chocaban al preparar el programa y daban un error de compilación). Cada preparación usa además su propia carpeta temporal.
+﻿· RED MÁS FIABLE: si internet va lento o se corta un momento, el Clasificador espera más y vuelve a intentarlo solo (hasta 3 veces). Un corte pasajero ya no se avisa como error.
+· Solo si la centralita no responde durante más de un día seguido se avisa una vez, para saber que ese ordenador no recibe versiones nuevas.
+· Los avisos automáticos de errores llevan un formato fijo y ya no incluyen tu nombre de usuario de Windows ni tus rutas personales: solo el detalle técnico.
+· CORREGIR EN UN CLIC: si un correo ha ido a la carpeta equivocada, botón derecho › «Clasificador: corregir carpeta» y pulsa la buena. Se mueve y aprende para los próximos (con «Deshacer»).
+· Al pasar el ratón por «¿Por qué está aquí?» se ve en una frase: «Asignado porque viene de …». Con el botón derecho sobre una carpeta, qué remitentes van a ella.
+· Avisos más discretos: la versión nueva y las direcciones que no funcionan salen en un aviso pequeño abajo a la derecha, que no tapa lo que haces y se puede dejar para más tarde.
+· «Direcciones»: el cursor ya está en el buscador al abrir (Ctrl+F, Esc) y al pasar el ratón se ve por qué va cada remitente.
+· MÁS SEGURO AL ACTUALIZAR: ahora también va firmado el número de versión, junto con el paquete y estas novedades. Nadie puede hacer que tu ordenador vuelva a una versión vieja ni enseñarte novedades falsas.
+· Antes de preguntarte si quieres actualizar, el Clasificador ya ha descargado la versión nueva y ha comprobado las firmas. Si algo no cuadra, ni te pregunta.
+· Con firma, las versiones dejadas en una carpeta compartida ya no se instalan: solo las de la centralita.
+· Lo que se envía al Buzón de problemas ya no lleva tus direcciones de correo (se cambian por «[correo]»).
+· MÁS SEGURO PARA TUS DIRECCIONES: si el archivo de direcciones no se puede leer en un momento (antivirus, OneDrive…), ya no se guarda nada encima: se espera y se avisa. Antes de cada cambio se guarda la versión anterior (las 30 últimas).
+· Si de golpe se van a quitar muchas direcciones (más de 5, o más del 10 % si tienes pocas), el Clasificador se para y te pregunta. Y antes de quitar cualquier dirección se guarda una copia de seguridad.
+· Las direcciones cuya carpeta se ha borrado se siguen quitando solas, pero con frenos: nunca al abrir Outlook, solo si la carpeta lleva al menos un día sin aparecer, y se puede deshacer.
+· Copias de seguridad que no tiran las buenas: se guardan las 5 últimas semanales y una por mes durante un año. Las copias que haces tú van aparte, dos copias seguidas ya no se pisan, y recuperar una copia ya no hace que el programa se vuelva a instalar solo.
+· Si al abrir Outlook falta el archivo de direcciones, se recuperan solas de la copia más reciente en vez de empezar de cero.
+· «Deshacer» también vale para eliminar e importar direcciones en «Direcciones».
+· Sin internet ya no se llena el registro de errores ni se envían avisos de error por eso.
+· Arreglo de la actualización automática: ya no se lanzan dos actualizaciones a la vez (que chocaban al preparar el programa y daban un error de compilación). Cada preparación usa además su propia carpeta temporal.
 · Al borrar una carpeta en Outlook, las direcciones que iban a ella se quitan solas de forma SEGURA (así dejan de dar el aviso «la carpeta ya no existe» cada vez que abres Outlook). Solo se quitan cuando se confirma que la carpeta se ha borrado de verdad (su buzón está cargado); si el buzón está desconectado, no se tocan. Lo quitado se guarda en «direcciones_quitadas.txt» por si acaso.
 · ARREGLO IMPORTANTE: al instalar/actualizar desde el código, el complemento quedaba con un nombre interno que no coincidía con el registrado y Outlook no lo cargaba (desaparecía el grupo «Clasificador»). Ya está corregido: ahora se prepara con el nombre correcto y carga bien.
 · IMPORTANTE (arreglo de seguridad): se ha quitado por completo la limpieza automática de direcciones de la versión anterior, que en algunos ordenadores podía borrar direcciones por error al actualizar. Ya NUNCA se borra ninguna dirección sola. Las direcciones cuya carpeta ya no existe simplemente aparecen marcadas arriba en «Direcciones» y las quitas tú a mano si quieres.
